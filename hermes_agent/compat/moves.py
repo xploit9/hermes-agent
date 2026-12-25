@@ -124,4 +124,6 @@ MOVES: dict[str, str] = {
     "agent.relay_compaction": "agent.compaction.relay_compaction",
     "agent.agent_init_compression_notice": "agent.compaction.agent_init_compression_notice",
     "agent.conversation_compression_feasibility": "agent.compaction.conversation_compression_feasibility",
+    # Same move; the pinned tldr catalog plugin imports this one.
+    "agent.compaction_display": "agent.compaction.compaction_display",
 }
