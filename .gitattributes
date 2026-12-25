@@ -50,6 +50,7 @@ tests/fixtures/prompt_surface/** text eol=lf
 /agent/compression_automation.py linguist-generated=true
 /agent/context_compressor_handoff_drive.py linguist-generated=true
 /agent/conversation_compression_feasibility.py linguist-generated=true
+/agent/conversation_compression_manual.py linguist-generated=true
 /agent/conversation_compression_reply_anchor.py linguist-generated=true
 /agent/relay_compaction.py linguist-generated=true
 /tools/ansi_strip.py linguist-generated=true
