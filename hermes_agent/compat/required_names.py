@@ -55,7 +55,9 @@ REQUIRED_NAMES: dict[str, str] = {
     "agent.agent_init_compression_notice": "module",  # v0.22.6..v1.1.0: agent/status_output.py:35@v1.1.0
     "agent.delegation_context": "module",  # v0.22.7..v0.23.0: tools/environments/local.py:307@v0.23.0
     "agent.compression_automation": "module",  # v2026.9.11..v1.1.0: agent/conversation_compression.py:3065@v1.1.0
+    "agent.conversation_compression_checkpoint": "module",  # v0.21.6..v1.1.0: agent/agent_init.py:1324@v1.1.0
     "agent.conversation_compression_feasibility": "module",  # v0.23.0..v1.1.0: agent/agent_runtime_helpers.py:1842@v1.1.0
+    "agent.conversation_compression_image_shrink": "module",  # v0.21.6..v1.1.0: agent/turn_request_assembly.py:139@v1.1.0
     "agent.conversation_compression_manual": "module",  # v0.21.6..v1.1.0: gateway/slash_commands_session.py:867@v1.1.0 (also CLI/TUI /compress: hermes_cli/cli_session_mixin.py:1030, tui_gateway/methods_slash.py:456)
     "agent.conversation_compression_reply_anchor": "module",  # v2026.9.24..v1.1.0: agent/conversation_compression.py:2284@v1.1.0
     "agent.context_compressor_handoff_drive": "module",  # v0.23.6..v1.1.0: agent/conversation_loop.py:194@v1.1.0
